@@ -4,4 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "rerun-sdk>=0.24.1",
+    "tide-sdk>=0.1.6",
+]

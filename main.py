@@ -103,7 +103,7 @@ def main():
     ap = argparse.ArgumentParser(description="Minimal XRP UDP client")
     ap.add_argument('--host', default='192.168.42.1', help='XRP IP (default: 192.168.42.1)')
     ap.add_argument('--hz', type=float, default=50.0, help='control rate (default: 50 Hz)')
-    ap.add_argument('--seconds', type=float, default=0, help='stop after N seconds (0 = run forever)')
+    ap.add_argument('--seconds', type=float, default=5, help='stop after N seconds (0 = run forever)')
     args = ap.parse_args()
 
     period = 1.0 / args.hz
